@@ -1,11 +1,6 @@
 # Christmas Lights Controller (PLC Ladder Logic)
 
 A PLC-based multi-mode Christmas lighting control system designed and implemented as a course project for **Specialized Computer Systems** at the **Technical University of Varna**.
-
-> **Course:** Specialized Computer Systems  
-> **University:** Technical University of Varna — Department of Computer Systems and Technologies (KST)  
-> **Author:** Dimitar Veselinov (Year IV, Group 2a, Faculty No. `22621429`)  
-> **Supervisor:** Asst. Prof. I. Boychev  
 > **PLC Environment:** Schneider Electric EcoStruxure Machine Expert – Basic (Ladder Diagram)
 
 ---
